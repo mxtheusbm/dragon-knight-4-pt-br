@@ -1,10 +1,10 @@
 # Dragon Knight 4 em português brasileiro
 
-Patch de tradução de fãs para a versão japonesa de Dragon Knight 4 de Super Famicom. A versão 0.2 beta inclui diálogos, escolhas, final, epílogo, menus e comandos de batalha.
+Patch de tradução de fãs para a versão japonesa de Dragon Knight 4 de Super Famicom. A versão 0.2.3 beta inclui diálogos, escolhas, final, epílogo, menus e comandos de batalha.
 
 ## Como aplicar
 
-1. Baixe o ZIP da [versão 0.2 beta](../../releases/tag/v0.2-beta) e extraia o arquivo `.bps`.
+1. Baixe o ZIP da [versão 0.2.3 beta](https://github.com/mxtheusbm/dragon-knight-4-pt-br/releases/tag/v0.2.3-beta) e extraia o arquivo `.bps`.
 2. No Floating IPS (Flips), selecione **Apply Patch**, escolha o `.bps` e depois a sua ROM japonesa original.
 3. Salve a ROM resultante com outro nome e abra esse arquivo no emulador.
 
